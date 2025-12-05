@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stray Kids Retro Arcade - SKZ PlayZone</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="pixel-background"></div>
+
+    <header class="retro-header">
+        <h1 class="main-title">✨ SKZ PLAYZONE 🎮</h1>
+        <nav class="main-nav">
+            <button class="nav-button" data-target="home-section">HOME</button>
+            <button class="nav-button" data-target="game-section">GAME ARCADE</button>
+            <button class="nav-button" data-target="about-section">ABOUT US</button>
+            <button class="nav-button" data-target="photobooth-section">PIXEL BOOTH</button>
+            <button class="nav-button" data-target="contact-section">CONTACT</button>
+            <button class="nav-button login-button" data-target="login-section">LOG IN</button>
+        </nav>
+    </header>
+
+    <main class="content-container">
+
+        <section id="home-section" class="content-section active">
+            <div class="game-boy-frame">
+                <div class="game-screen">
+                    <img src="images/skz_pixel_main.gif" alt="Stray Kids Pixelated Main Image" class="skz-pixel-art">
+                    <div class="screen-text-overlay">
+                        <p class="blinking-text">P R E S S &nbsp; &nbsp; S T A R T</p>
+                    </div>
+                </div>
+                <div class="game-boy-buttons">
+                    <button class="action-button a-button">A</button>
+                    <button class="action-button b-button">B</button>
+                </div>
+            </div>
+
+            <div class="intro-details">
+                <h2>WELCOME, STAY!</h2>
+                <p>Dive into the **SKZ PlayZone**, your ultimate **Retro Y2K Arcade** dedicated to the global phenomenon, **Stray Kids**! Get ready for a blast of pixelated fun, cool aesthetics, and interactive challenges.</p>
+                <p>Current Featured Game: **HYUNJIN'S OBBY PIXEL** - Jump, dodge, and collect 8-bit *Lalala* power-ups!</p>
+                <a href="#game-section" class="cool-link">START GAME NOW »</a>
+            </div>
+        </section>
+
+        <section id="game-section" class="content-section hidden">
+            <h2>🕹️ GAME ARCADE: LEVEL UP YOUR STAY</h2>
+            <div class="game-list">
+                <div class="game-card">
+                    <img src="images/obby_pixel_preview.png" alt="Obby Pixel Preview" class="game-preview">
+                    <h3>HYUNJIN'S OBBY PIXEL</h3>
+                    <p>Classic 8-bit platformer. Collect JYP-bits!</p>
+                    <button class="retro-button start-game-btn" data-game="obby">START</button>
+                </div>
+                <div class="game-card">
+                    <img src="images/rhythm_game_preview.png" alt="Rhythm Game Preview" class="game-preview">
+                    <h3>S-CLASS BEAT DROP</h3>
+                    <p>A fast-paced rhythm challenge with SKZ tracks.</p>
+                    <button class="retro-button start-game-btn" disabled>COMING SOON!</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-section" class="content-section hidden">
+            <h2>⭐ ABOUT SKZ PLAYZONE & THE STAY DEVS</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>OUR MISSION: Y2K VIBES ONLY</h3>
+                    <p>SKZ PlayZone was founded by **STAY Devs** in 2024 to fuse the high-energy, cutting-edge spirit of Stray Kids with the nostalgic, vibrant aesthetic of the **Y2K and Retro Pixel Era**. We aim to create a community where fans can play, connect, and celebrate their favorite group in a unique, interactive digital space.</p>
+                    <p>This isn't just a website; it's a **digital arcade machine** designed specifically for **FANS (STAY)**, ensuring every button press is a satisfying, retro journey.</p>
+                </div>
+                <div class="about-card interactive-detail">
+                    <h3>INTERACTIVE MEMBER SPOTLIGHT</h3>
+                    <div class="member-carousel">
+                        <div class="member-slide active" data-member="Bang Chan">
+                            <img src="images/chan_pixel.png" alt="Bang Chan Pixel Avatar" class="member-avatar">
+                            <h4>BANG CHAN (Leader-Nim)</h4>
+                            <p>Code Master & Producer: Oversees all audio-visual operations and keeps the Arcade running 24/7. His power-up is **Wolf Gang Remix**!</p>
+                        </div>
+                        <div class="member-slide" data-member="Felix">
+                            <img src="images/felix_pixel.png" alt="Felix Pixel Avatar" class="member-avatar">
+                            <h4>FELIX (The Sun)</h4>
+                            <p>Visual/Aesthetic Designer: Responsible for the iconic Y2K aesthetic and the cool, cute pixel art. He brings the sunshine to every game level.</p>
+                        </div>
+                        <button class="prev-btn">◀</button>
+                        <button class="next-btn">▶</button>
+                    </div>
+                </div>
+            </div>
+            </section>
+
+        <section id="photobooth-section" class="content-section hidden">
+            <h2>📸 PIXEL PHOTO BOOTH: SKZ EDITION</h2>
+            <p>Ready for your Y2K-inspired **Stray Kids** photo? Strike a pose!</p>
+            <div class="photobooth-frame">
+                <video id="webcam-feed" autoplay playsinline></video>
+                <canvas id="photo-canvas" style="display: none;"></canvas>
+                </div>
+            <button id="capture-btn" class="retro-button">CAPTURE MOMENT</button>
+            <button id="download-btn" class="retro-button" style="display: none;">DOWNLOAD PIXEL PIC</button>
+            <p class="camera-info">*Camera access required. Your privacy is protected; no images are stored.</p>
+        </section>
+
+        <section id="login-section" class="content-section hidden">
+            <h2>🔒 ACCESS DENIED! PLEASE LOG IN</h2>
+            <div class="auth-form-container">
+                <form id="login-form" class="auth-form">
+                    <h3>LOG IN</h3>
+                    <input type="text" placeholder="Username (STAY Name)" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="retro-button">ENTER ARCADE</button>
+                    <p class="switch-link" data-switch-to="signup">New STAY? Sign Up Here!</p>
+                </form>
+
+                <form id="signup-form" class="auth-form hidden">
+                    <h3>SIGN UP</h3>
+                    <input type="email" placeholder="Email" required>
+                    <input type="text" placeholder="Desired STAY Name" required>
+                    <input type="password" placeholder="Create Password" required>
+                    <button type="submit" class="retro-button">JOIN THE ZONE</button>
+                    <p class="switch-link" data-switch-to="login">Already a member? Log In!</p>
+                </form>
+            </div>
+        </section>
+
+        <section id="contact-section" class="content-section hidden">
+            <h2>📧 CONTACT THE STAY DEVS</h2>
+            <p>Got a bug? Want to submit a game idea? Reach out to our team!</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Your STAY Name" required>
+                <input type="email" placeholder="Your Email Address" required>
+                <textarea placeholder="Your Message (Max 256 Characters)" maxlength="256" required></textarea>
+                <button type="submit" class="retro-button">SEND MESSAGE</button>
+            </form>
+            <div class="social-links">
+                <p>Follow our development updates:</p>
+                <a href="#" class="cool-link">Twitter/X Dev Account</a> | <a href="#" class="cool-link">GitHub</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="retro-footer">
+        <p>© 2024 SKZ PLAYZONE - A fan-made project for STAY. All rights to Stray Kids belong to JYP Entertainment.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <audio id="click-sound" src="images/gameboy_click.mp3" preload="auto"></audio> </body>
+</html>
